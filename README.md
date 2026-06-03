@@ -21,7 +21,7 @@ MacMate is a fun prank app that makes your MacBook feel alive. Open the lid and 
 Open Terminal and run:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/lewishurd/macmate/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/Jelahu/macmate/main/install.sh | sudo bash
 ```
 
 That's it. MacMate installs itself and starts running in the background immediately. It will also start automatically every time you turn on your Mac.

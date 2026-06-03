@@ -2,7 +2,7 @@
 
 Give your Mac a little personality.
 
-MacMate is a fun prank app that makes your MacBook feel alive. Open the lid and it greets you. Try to close it and it protests. Oh, and if you're a little rough with it... it might just let you know.
+MacMate is a fun prank app that makes your MacBook feel alive. Open the lid and it greets you. Try to close it and it protests. If you drop it, it will also complain.
 
 > ⚠️ **Important:** MacMate is intended to be installed on your own machine, or on a friend's machine **with their knowledge and consent**. Installing it on someone's computer without their permission may constitute unauthorised access under computer misuse laws in your country. Don't be that person.
 
